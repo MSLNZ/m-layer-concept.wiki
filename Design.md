@@ -36,3 +36,7 @@ The M-layer provides several important functions:
 * It may be used to render quantity values in formats that people wish to see (hiding unwanted details)
 
 The first point should apply to different systems (i.e., stored by one system and retrieved by another), but there is not yet a diversity of different systems using the M-layer. Instead, this project will store sufficient metadata in records to support reconciliation later.
+
+### Types of scale
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scales.png "UML class diagram showing different scale classes")
