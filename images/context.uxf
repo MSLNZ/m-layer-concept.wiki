@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>20</x>
+      <y>20</y>
+      <w>710</w>
+      <h>250</h>
+    </coordinates>
+    <panel_attributes>Context
+--
++ aspect_reg : AspectRegister
++ scale_reg : ScaleRegister
++ reference_reg : ReferenceRegister
+
+- _context : Context /* Link to an external Context for further info */
+- _locale            /* Default rendering and recording choices */
+--
++ convert(quantity_value : QuantityValue, dst_scale : ID) : QuantityValue
++ conversion_function(aspect_value : QuantityValue, dst_scale : ID) : Function
++ str(aspect : ID) : String
++ repr(aspect : ID) : String
++ str(reference : ID) : String
++ repr(reference : ID) : String
+--
+Responsibilities 
+-- Legitimate conversions between different scales
+-- Rendering and recording (storing) quantity values</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
