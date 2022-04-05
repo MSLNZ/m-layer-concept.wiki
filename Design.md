@@ -11,7 +11,7 @@ The M-layer extends this:
 * The kind of the quantity is also made explicit. That is, 10 kg is an expression of the kind of quantity mass. Digital systems need a specification for the kind of quantity, but this is not part of the quantity-value expression. 
 
 ### Unique identifiers
-Part of the general idea of quantity is that there is a classification of kinds of quantity. For example, an apple and a dog each have an aspect in common that can be compared: they each have a mass. We need a way to uniquely identify the kind of quantity, like 'mass', so that a digital system can determine this aspect ('aspect' is a more general term that encompasses 'kind of quantity').
+Part of the general idea of quantity is that there is a classification of kinds of quantity. For example, an apple and a dog each have an aspect in common that can be compared: they each have a mass. We need a way to uniquely identify the kind of quantity, like 'mass', so that a digital system can determine this aspect.
 
 Similarly, the references (units) in quantity values need to be uniquely identified (the many ways of writing conventional unit names and symbols prevent systems from rigorously processing textual identifiers). Furthermore, scales (extended references) in an M-layer need unique identities, because there are some conventional units used by more than one class of scale.
 
@@ -54,7 +54,7 @@ Only unique identifiers for different objects are needed to encode M-layer quant
 
 The following figures show UML class diagrams for these registers.
 
-The `AspectRegister` class looks after instances of `Aspect` or `KindOfQuantity`, which will be stored and indexed by a unique identifier. We distinguish between a `Aspect` and `KindOfQuantity`, reserving the latter for quantities expressed on a ratio scale only. 
+The `AspectRegister` class looks after instances of `Aspect`, which will be stored and indexed by a unique identifier. The term 'aspect' is used here in a sense that encompasses 'kind of quantity' but may be used more broadly. Things that are not strictly quantities, like method-defined measurements, may be considered as aspects.  
 
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/aspect_register.png "UML class diagram for the register of aspects")
 
