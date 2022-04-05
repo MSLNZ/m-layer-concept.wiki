@@ -42,6 +42,17 @@ The figure below shows a UML class diagram with different classes of scale.
 
 A `RatioScale` is also called a `Quantity` here, because that corresponds to common usage. We simply refer to a `NominalScale` as a `Scale`, because that is the most basic category of scale . 
 
-We do distinguish between a `Reference` and a `Unit`, reserving the latter for quantities expressed on a ratio scale only. 
+We do, however, distinguish between a `Reference` and a `Unit`, reserving the latter for quantities expressed on a ratio scale only. 
 
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale.png "UML class diagram showing different scale classes")
+
+### Registers
+Only unique identifiers for different objects are needed to encode M-layer quantity expressions, but additional information may be required when converting expressions, rendering expressions, or making records of expressions for later use. So, there are dedicated registers to hold information about specific scales, aspects and references (units). 
+
+The following figures show UML class diagrams for these registers.
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/aspect_register.png "UML class diagram for the register of aspects")
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale_register.png "UML class diagram for the register of scales")
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/reference_register.png "UML class diagram for the register of references (units)")
