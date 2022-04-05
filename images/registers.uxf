@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>20</x>
+      <y>150</y>
+      <w>410</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>AspectRegister
+--
+- _aspect_reg : AspectRegister
+--
++ from_id(aspect : ID) : Aspect
++ scales_for(aspect_id) : Scale[0..*]
+--
+Responsibilities
+-- Unique IDs for aspects and kinds of quantity
+-- Associated Scales with Aspects </panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>20</x>
+      <y>20</y>
+      <w>360</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>ScaleRegister
+--
+- _scale_reg : ScaleRegister
+--
++ from_id(scale : ID) : Scale
+--
+Responsibilities 
+-- Unique IDs for extended scales</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>20</x>
+      <y>300</y>
+      <w>370</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>ReferenceRegister
+--
+- _ref_reg : ReferenceRegister
+--
++ from_id(reference : ID) : Reference
+--
+Responsibilities 
+-- Unique IDs for conventional units 
+   and other references</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
