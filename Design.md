@@ -64,3 +64,8 @@ The extended references are managed by the `ScaleRegister` class. Instances of t
 The `ReferenceRegister` class looks after existing units and other references. Instances of `Reference` will be stored and indexed by a unique identifier. We distinguish between a `Reference` and a `Unit`, reserving the latter for quantities expressed on a ratio scale only. 
 
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/reference_register.png "UML class diagram for the register of references (units)")
+
+### Context
+A `Context` class holds the various registers in an M-layer and provides an interface to basic M-layer functionality. 
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/context.png "UML class diagram for context") 
