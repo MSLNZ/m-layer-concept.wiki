@@ -39,4 +39,4 @@ The first point should apply to different systems (i.e., stored by one system an
 
 ### Types of scale
 
-![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scales.png "UML class diagram showing different scale classes")
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale.png "UML class diagram showing different scale classes")
