@@ -38,5 +38,10 @@ The M-layer provides several important functions:
 The first point should apply to different systems (i.e., stored by one system and retrieved by another), but there is not yet a diversity of different systems using the M-layer. Instead, this project will store sufficient metadata in records to support reconciliation later.
 
 ### Types of scale
+The figure below shows a UML class diagram with different classes of scale. 
+
+A `RatioScale` is also called a `Quantity` here, because that corresponds to common usage. We simply refer to a `NominalScale` as a `Scale`, because that is the most basic category of scale . 
+
+We do distinguish between a `Reference` and a `Unit`, reserving the latter for quantities expressed on a ratio scale only. 
 
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale.png "UML class diagram showing different scale classes")
