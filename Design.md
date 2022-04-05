@@ -29,6 +29,11 @@ As a special notation, we express a quantity `q` as a triplet:
 ```
 where `{q}` denotes the value, `[q]` denotes the scale identifier, and `<q>` denotes the aspect identifier. 
 
+A UML class diagram for quantity value objects is shown below. It is essentially a container for the triplet `({q}, <q>, [q])`.
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/quantity-value.png "UML class diagram for a quantity value")
+
+
 ### Rendering and recording quantity values
 The M-layer provides several important functions:
 * It may be used to store and retrieve quantity values without loss of information
@@ -42,8 +47,6 @@ The figure below shows a UML class diagram with different classes of scale.
 
 A `RatioScale` is also called a `Quantity` here, because that corresponds to common usage. We simply refer to a `NominalScale` as a `Scale`, because that is the most basic category of scale . 
 
-We do, however, distinguish between a `Reference` and a `Unit`, reserving the latter for quantities expressed on a ratio scale only. 
-
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale.png "UML class diagram showing different scale classes")
 
 ### Registers
@@ -51,8 +54,18 @@ Only unique identifiers for different objects are needed to encode M-layer quant
 
 The following figures show UML class diagrams for these registers.
 
+The `AspectRegister` class looks after instances of `Aspect` or `KindOfQuantity`, which will be stored and indexed by a unique identifier. We distinguish between a `Aspect` and `KindOfQuantity`, reserving the latter for quantities expressed on a ratio scale only. 
+
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/aspect_register.png "UML class diagram for the register of aspects")
 
+The extended references are managed by the `ScaleRegister` class. Instances of the different classes of scale will be indexed by a unique identifier.
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale_register.png "UML class diagram for the register of scales")
 
+The `ReferenceRegister` class looks after existing units and other references. Instances of `Reference` will be stored and indexed by a unique identifier. We distinguish between a `Reference` and a `Unit`, reserving the latter for quantities expressed on a ratio scale only. 
+
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/reference_register.png "UML class diagram for the register of references (units)")
+
+### Context
+A `Context` class holds the various registers in an M-layer and provides an interface to basic M-layer functionality. 
+
+![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/context.png "UML class diagram for context") 
