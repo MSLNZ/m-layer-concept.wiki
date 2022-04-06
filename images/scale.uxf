@@ -5,17 +5,15 @@
     <id>UMLClass</id>
     <coordinates>
       <x>60</x>
-      <y>160</y>
+      <y>190</y>
       <w>410</w>
-      <h>160</h>
+      <h>130</h>
     </coordinates>
-    <panel_attributes>Scale
-{alias for NominalScale}
+    <panel_attributes>NominalScale
 --
 + scale : ID
 + name : String
 + reference : ID
-- conversion_functional : Function
 --
 --
 Responsibilities
@@ -53,8 +51,8 @@ Responsibilities
       <w>200</w>
       <h>40</h>
     </coordinates>
-    <panel_attributes>Quantity
-{alias for RatioScale}</panel_attributes>
+    <panel_attributes>RatioScale
+{alias Quantity}</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
