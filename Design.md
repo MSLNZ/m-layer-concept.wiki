@@ -11,7 +11,7 @@ The M-layer extends this:
 * The kind of the quantity is also made explicit. That is, 10 kg is an expression of the kind of quantity mass. Digital systems need a specification for the kind of quantity, but this is not part of the quantity-value expression. 
 
 ### Unique identifiers
-One of the assumptions we have to make is that quantities can be classified into kinds of quantity. For example, an apple and a dog each have an aspect in common that can be compared: they each have a mass. We need a way to uniquely identify such aspects, like 'mass', in digital systems. 
+One of the assumptions we have to make is that quantities can be classified into kinds of quantity. For example, an apple and a dog each have an individual aspect that can be compared: they each have a mass. We need a way to uniquely identify such aspects, like 'mass', in digital systems. 
 
 Similarly, the references (units) in quantity values need to be uniquely identified (the many ways of writing conventional unit names and symbols prevent systems from rigorously processing textual identifiers). Furthermore, scales (extended references) in an M-layer need unique identities, because there are some conventional units used by more than one class of scale.
 
