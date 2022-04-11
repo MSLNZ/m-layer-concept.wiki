@@ -7,16 +7,14 @@
       <x>20</x>
       <y>20</y>
       <w>170</w>
-      <h>100</h>
+      <h>70</h>
     </coordinates>
-    <panel_attributes>QuantityValue
+    <panel_attributes>AspectValue
 --
++ aspect : ID
 + value
 + scale : ID
-+ aspect : ID
---
-+ str() : String 
-+ repr() : String </panel_attributes>
+</panel_attributes>
     <additional_attributes/>
   </element>
 </diagram>
