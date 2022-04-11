@@ -7,7 +7,7 @@
       <x>20</x>
       <y>20</y>
       <w>710</w>
-      <h>250</h>
+      <h>200</h>
     </coordinates>
     <panel_attributes>Context
 --
@@ -18,12 +18,8 @@
 - _context : Context /* Link to an external Context for further info */
 - _locale            /* Default rendering and recording choices */
 --
-+ convert(quantity_value : QuantityValue, dst_scale : ID) : QuantityValue
-+ conversion_function(aspect_value : QuantityValue, dst_scale : ID) : Function
-+ str(aspect : ID) : String
-+ repr(aspect : ID) : String
-+ str(reference : ID) : String
-+ repr(reference : ID) : String
++ convert(aspect_value : AspectValue, dst_scale : ID) : AspectValue
++ conversion_function(aspect_value : AspectValue, dst_scale : ID) : Function
 --
 Responsibilities 
 -- Legitimate conversions between different scales

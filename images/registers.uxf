@@ -7,18 +7,14 @@
       <x>90</x>
       <y>230</y>
       <w>410</w>
-      <h>130</h>
+      <h>80</h>
     </coordinates>
     <panel_attributes>AspectRegister
 --
-- _aspect_reg : AspectRegister
 --
-+ from_id(aspect : ID) : Aspect
-+ scales_for(aspect_id) : Scale[0..*]
 --
 Responsibilities
--- Unique IDs for aspects and kinds of quantity
--- Associated Scales with Aspects </panel_attributes>
+-- Unique IDs for aspects and kinds of quantity</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
@@ -26,17 +22,17 @@ Responsibilities
     <coordinates>
       <x>110</x>
       <y>10</y>
-      <w>360</w>
+      <w>400</w>
       <h>100</h>
     </coordinates>
     <panel_attributes>ScaleRegister
 --
-- _scale_reg : ScaleRegister
 --
-+ from_id(scale : ID) : Scale
 --
 Responsibilities 
--- Unique IDs for extended scales</panel_attributes>
+-- Unique IDs for extended scales
+-- Corresponding IDs for conventional scales
+-- Type of scale</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
@@ -45,13 +41,11 @@ Responsibilities
       <x>90</x>
       <y>540</y>
       <w>370</w>
-      <h>110</h>
+      <h>80</h>
     </coordinates>
     <panel_attributes>ReferenceRegister
 --
-- _ref_reg : ReferenceRegister
 --
-+ from_id(reference : ID) : Reference
 --
 Responsibilities 
 -- Unique IDs for conventional units 
@@ -79,14 +73,13 @@ Responsibilities
       <x>600</x>
       <y>600</y>
       <w>180</w>
-      <h>90</h>
+      <h>80</h>
     </coordinates>
     <panel_attributes>Reference
 {alias for Unit}
 --
 + reference : ID
-+ name
-- _metadata_ref</panel_attributes>
++ name</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
