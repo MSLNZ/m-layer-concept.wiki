@@ -54,7 +54,7 @@ The `AspectRegister` keeps records about aspects, which will be indexed by a uni
 The extended references are recorded in a `ScaleRegister`. 
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/scale_register.png "UML class diagram for the register of scales")
 
-The `ReferenceRegister` keeps records of existing units and other references. Instances of `Reference` will be indexed by a unique identifier. 
+The `ReferenceRegister` keeps records of existing units and other references. Instances of `Reference` will each have a unique identifier. 
 
 ![alt text](https://github.com/apmp-dxfg/m-layer-concept/wiki/images/reference_register.png "UML class diagram for the register of references (units)")
 
